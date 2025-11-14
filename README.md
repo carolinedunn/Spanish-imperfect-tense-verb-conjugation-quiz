@@ -3,8 +3,7 @@
 This project shows how to build your own Spanish verb conjugation multiple choice quiz using Python and a Raspberry Pi.  
 All versions of the code inside this repo were generated using iterative prompts through Google Gemini.
 
-The goal is simple:  
-Replace boring flashcards with an interactive quiz tool you can customize.
+[![AP Spanish Study Hack: Build a Verb Conjugation Quiz with AI](How%20to%20code%20quizzes%20with%20AI%20(1).jpg)](https://youtu.be/jAMge61R9Ok)
 
 ## What This Project Does
 This quiz tests imperfect tense Spanish verbs in a multiple choice format.  
